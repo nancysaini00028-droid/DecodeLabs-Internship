@@ -18,6 +18,11 @@ During this internship, I worked on hands-on AI and Machine Learning projects to
 - Algorithm: Logistic Regression / KNN
 - Skills Learned: Data preprocessing, model training, testing, evaluation.
 
+### Project 3: Tech Stack Recommender System
+- Developed a machine learning-based recommendation system that suggests the top 3 technology career roles based on user skills.
+- Techniques: TF-IDF Vectorization and Cosine Similarity
+- Skills Learned: Recommendation systems, text processing, skill matching, career role prediction.
+
 ## Technologies Used
 - Python
 - NumPy
